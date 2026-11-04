@@ -14,6 +14,18 @@ And free, for everyone, every day.
 
 ---
 
+### ◈ MAINTAINERS
+
+<a href="https://github.com/ahmedarif193"><img src="https://github.com/ahmedarif193.png?size=64" width="64" alt="ahmedarif193"></a>
+<a href="https://github.com/osbre"><img src="https://github.com/osbre.png?size=64" width="64" alt="osbre"></a>
+<a href="https://github.com/enginelesscc"><img src="https://github.com/enginelesscc.png?size=64" width="64" alt="enginelesscc"></a>
+
+**[Ahmed Arif](https://github.com/ahmedarif193)**: founder and lead maintainer\
+**[Ostap Brehin](https://github.com/osbre)**: maintainer\
+**[Vivyy](https://github.com/enginelesscc)**: maintainer
+
+---
+
 ### ◈ OUR MISSION
 
 **A system that stays maintainable in the long run.**
