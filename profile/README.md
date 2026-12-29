@@ -6,7 +6,7 @@
 
 Welcome to **LiberNT**, a free NT operating system built out of love for the NT architecture. The name says it: *liber* is Latin for **free**.
 
-Started by **[Ahmed Arif](https://github.com/ahmedarif193)** and maintained by **[Ahmed Arif](https://github.com/ahmedarif193)**, **[Ostap Brehin](https://github.com/osbre)** and **[Vivyy](https://github.com/enginelesscc)**, LiberNT targets **Windows® 11 compatibility** on **amd64, arm64 and riscv64**, with room for freestyle and experimental features.
+Started by **[Ahmed Arif](https://github.com/ahmedarif193)** and maintained by **[Ahmed Arif](https://github.com/ahmedarif193)**, **[Ostap Brehin](https://github.com/osbre)**, **[Vivyy](https://github.com/enginelesscc)**, **[mikuta0407](https://github.com/mikuta0407)**, **[EARZU CHAN](https://github.com/EarzuChan)** and **[eitan3](https://github.com/eitan3)**, LiberNT targets **Windows® 11 compatibility** on **amd64, arm64 and riscv64**, with room for freestyle and experimental features.
 
 We believe an operating system should be **stable. Reliable. Efficient.**
 
@@ -20,7 +20,7 @@ And free, for everyone, every day.
 <a href="https://github.com/osbre"><img src="https://github.com/osbre.png?size=64" width="64" alt="osbre"></a>
 <a href="https://github.com/enginelesscc"><img src="https://github.com/enginelesscc.png?size=64" width="64" alt="enginelesscc"></a>
 
-**[Ahmed Arif](https://github.com/ahmedarif193)** &bull; **[Ostap Brehin](https://github.com/osbre)** &bull; **[Vivyy](https://github.com/enginelesscc)**
+**[Ahmed Arif](https://github.com/ahmedarif193)** &bull; **[Ostap Brehin](https://github.com/osbre)** &bull; **[Vivyy](https://github.com/enginelesscc)** &bull; **[mikuta0407](https://github.com/mikuta0407)** &bull; **[EARZU CHAN](https://github.com/EarzuChan)** &bull; **[eitan3](https://github.com/eitan3)**
 
 ---
 
